@@ -1,0 +1,12 @@
+[project]
+name = "sesac-day07"
+version = "0.1.0"
+description = "숙명여대 SeSAC AI 과정 7일차 스타터 저장소"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipykernel>=6.29",
+    "langchain-upstage>=0.7.7",
+    "pydantic>=2.11",
+    "python-dotenv>=1.0",
+]
