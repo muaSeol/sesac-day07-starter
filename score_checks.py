@@ -62,7 +62,7 @@ def show_checks(name, runs, checks, script):
     """
     print(f"[{name}]")
     if not runs:
-        print("보낸 확인 문항이 없습니다. 확인 문항을 적은 셀과 앞 셀들을 먼저 실행합니다.")
+        print("보낸 확인 문항이 없습니다. 이 셀의 TODO를 채웠는지, 확인 문항을 적은 셀을 실행했는지 봅니다.")
         return {"맞힘": 0, "문항": 0, "입력 토큰": 0, "빠진 사실": []}
     print("문항 | 정답 낱말 | 대본의 턴 | 보낸 컨텍스트에 정답 낱말 | 맞힘 | 답")
     hits, tokens, missed = 0, [], []
